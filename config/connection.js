@@ -10,7 +10,7 @@ if (process.env.JAWSDB_URL){
     port: 3306,
     host: "localhost",
     user: "root",
-    password: "u8zu5ve1988",
+    password: "some_pass",
     database: "burger_db"
   });
 }
